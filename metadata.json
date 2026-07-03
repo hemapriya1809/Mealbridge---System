@@ -1,0 +1,6 @@
+{
+  "name": "MealBridge",
+  "description": "Connecting surplus food with people in need. A platform to reduce food waste, fight hunger, and support NGOs, volunteers, and shelters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
